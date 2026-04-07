@@ -140,3 +140,23 @@
   .dashboard-content { padding: 16px; }
   .dashboard-topbar { padding: 12px 16px; }
 }
+/* ── Mobile Responsive ── */
+@media (max-width: 768px) {
+  .dashboard-main { margin-left: 0; }
+  .dashboard-content { padding: 16px 12px 80px; }
+  .dashboard-topbar { padding: 12px 16px 12px 64px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .stat-card { padding: 16px; }
+  .stat-card__value { font-size: 1.5rem; }
+  .content-card__header { padding: 14px 16px; flex-wrap: wrap; gap: 8px; }
+  .content-card__body { padding: 16px; }
+  .data-table { font-size: .78rem; }
+  .data-table th, .data-table td { padding: 10px 10px; }
+  .chat-fab { bottom: 20px; right: 16px; }
+}
+
+@media (max-width: 480px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .dashboard-topbar__sub { display: none; }
+  .btn-lg { padding: 12px 20px; font-size: .9rem; }
+}
